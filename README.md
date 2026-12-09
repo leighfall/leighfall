@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.autumnhenderson.com"><img src="https://img.shields.io/badge/Website-7D02CF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4=" alt="Website"></a>&nbsp;
   <a href="https://www.linkedin.com/in/autumnlhenderson/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;
   <a href="https://www.facebook.com/autumn.henderson.94"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>&nbsp;
   <a href="https://www.youtube.com/channel/UC2_-EnWVBGyD-TOqbx_je5g"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>&nbsp;
@@ -33,14 +34,14 @@ I'm a lead software engineer at **Cadre5**, building web apps for national labor
 | [Portfolio](https://www.autumnhenderson.com) | My personal site ([repo](https://github.com/leighfall/leighfall.github.io)) | Vue 3, TypeScript |
 | [Conference Notes](https://conference-notes-red.vercel.app/) | My notes from tech conferences and talks ([repo](https://github.com/leighfall/conference-notes)) | Nuxt, Vue 3, TypeScript |
 | [claude-skills](https://github.com/leighfall/claude-skills) | My personal Claude Code harness: rules, commands, and skills that travel with me | Markdown |
-| Hallway Track 🔒 | A community hub for tech conferences | Nuxt, Supabase, Postgres |
-| Life App 🔒 | A personal dashboard for finances, marathon training, and more | Nuxt, Supabase, Postgres |
-| Car Maintenance 🔒 | Keeping track of everything my car needs | Vue, Pinia, Express, Prisma |
+| Hallway&nbsp;Track&nbsp;🔒 | A community hub for tech conferences | Nuxt, Supabase, Postgres |
+| Life&nbsp;App&nbsp;🔒 | A personal dashboard for finances, marathon training, and more | Nuxt, Supabase, Postgres |
+| Car&nbsp;Maintenance&nbsp;🔒 | Keeping track of everything my car needs | Vue, Pinia, Express, Prisma |
 
 ### 🌱 Off the Clock
 
 - 🏃 **Moving:** yoga, rock climbing, and 3 marathons so far ([climbing videos](https://www.youtube.com/channel/UC2_-EnWVBGyD-TOqbx_je5g))
-- 🐱 **Fostering:** 30 kittens and counting
+- 🐱 **Fostering:** 30 kittens and counting with [Young-Williams Animal Center](https://www.young-williams.org/)
 - 🎤 **Conferences:** speed running tech conferences (and taking [notes](https://conference-notes-red.vercel.app/))
 - 📚 **Reading:** two book clubs, currently reading *Dungeon Crawler Carl* ([StoryGraph](https://app.thestorygraph.com/profile/leighfall))
 - 🌿 **Gardening:** growing whatever survives me
@@ -61,3 +62,5 @@ I'm a lead software engineer at **Cadre5**, building web apps for national labor
   <img src="assets/garden/garden-3.jpg" alt="My garden" width="32%">
 </p>
 -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7D02CF,50:CF02BB,100:CF0254&height=120&section=footer" alt="" width="100%">

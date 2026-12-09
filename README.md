@@ -34,8 +34,8 @@ I'm a lead software engineer at **Cadre5**, building web apps for national labor
 | [Portfolio](https://www.autumnhenderson.com) | My personal site ([repo](https://github.com/leighfall/leighfall.github.io)) | Vue 3, TypeScript |
 | [Conference Notes](https://conference-notes-red.vercel.app/) | My notes from tech conferences and talks ([repo](https://github.com/leighfall/conference-notes)) | Nuxt, Vue 3, TypeScript |
 | [claude-skills](https://github.com/leighfall/claude-skills) | My personal Claude Code harness: rules, commands, and skills that travel with me | Markdown |
-| Hallway&nbsp;Track&nbsp;🔒 | A community hub for tech conferences | Nuxt, Supabase, Postgres |
-| Life&nbsp;App&nbsp;🔒 | A personal dashboard for finances, marathon training, and more | Nuxt, Supabase, Postgres |
+| [Hallway&nbsp;Track](https://www.hallwaytrack.dev)&nbsp;🔒 | A community hub for tech conferences (under construction 🚧) | Nuxt, Supabase, Postgres |
+| [Life&nbsp;App](https://life-app-ashy.vercel.app/finance)&nbsp;🔒 | A personal dashboard for finances, marathon training, and more | Nuxt, Supabase, Postgres |
 | Car&nbsp;Maintenance&nbsp;🔒 | Keeping track of everything my car needs | Vue, Pinia, Express, Prisma |
 
 ### 🌱 Off the Clock
